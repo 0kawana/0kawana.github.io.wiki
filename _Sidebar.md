@@ -1,1 +1,2 @@
-Home
+[Home](Home)  
+[Words](words)
